@@ -1,0 +1,25 @@
+{
+  "skill": "first-principles-thinking",
+  "test_cases": [
+    {
+      "input": "用第一性原理分析这个问题",
+      "should_trigger": true
+    },
+    {
+      "input": "我卡住了，帮我拆一下假设",
+      "should_trigger": true
+    },
+    {
+      "input": "帮我用第一性原理思考",
+      "should_trigger": true
+    },
+    {
+      "input": "今天天气怎么样",
+      "should_trigger": false
+    },
+    {
+      "input": "写一首诗",
+      "should_trigger": false
+    }
+  ]
+}
