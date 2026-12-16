@@ -1,0 +1,20 @@
+{
+  "skill": "first-principles-thinking",
+  "test_cases": [
+    {
+      "name": "traffic_stuck",
+      "input": "用第一性原理帮我分析为什么我的X内容单条不过百",
+      "assertions": ["Asks to clarify problem", "Requests list of beliefs", "Marks facts vs assumptions", "Proposes minimal test"]
+    },
+    {
+      "name": "career_decision",
+      "input": "我卡住了，不知道要不要辞职去创业，用第一性原理拆一下",
+      "assertions": ["Follows core workflow", "Separates goal from method", "Suggests small test"]
+    },
+    {
+      "name": "five_whys",
+      "input": "用五问法帮我拆一下我为什么总是拖延",
+      "assertions": ["Applies repeated why questions", "Stops at changeable cause"]
+    }
+  ]
+}
